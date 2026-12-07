@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Prompt', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+}
+
+.font-display {
+  font-family: 'Prompt', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
+@keyframes driftUp {
+  0% {
+    transform: translateY(12px) scale(0.95);
+    opacity: 0.14;
+  }
+  50% {
+    transform: translateY(-10px) scale(1.03);
+    opacity: 0.28;
+  }
+  100% {
+    transform: translateY(12px) scale(0.95);
+    opacity: 0.14;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-drift-math {
+  animation: driftUp 7s ease-in-out infinite;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: marqueeScroll 24s linear infinite;
+}
+
+@keyframes podiumShimmer {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  55%, 100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+.animate-podium-shimmer {
+  animation: podiumShimmer 3.8s ease-in-out infinite;
+}
+
+@keyframes haloSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-halo-spin {
+  animation: haloSpin 14s linear infinite;
+}
+
+@keyframes sparkleTwinkle {
+  0%, 100% {
+    transform: scale(0.75) rotate(0deg);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.18) rotate(25deg);
+    opacity: 1;
+  }
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkleTwinkle 2.4s ease-in-out infinite;
+}
+
+@keyframes spotlightBreath {
+  0%, 100% {
+    opacity: 0.48;
+  }
+  50% {
+    opacity: 0.78;
+  }
+}
+
+.animate-spotlight-breath {
+  animation: spotlightBreath 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-drift-math,
+  .animate-marquee,
+  .animate-podium-shimmer,
+  .animate-halo-spin,
+  .animate-sparkle-twinkle,
+  .animate-spotlight-breath {
+    animation: none;
+  }
+}
+
+
+/* Lightweight text reveal and subtle stage motion */
+.typewriter-text { white-space: nowrap; }
+.typing-caret { display: inline-block; margin-left: 2px; animation: typing-blink 0.8s steps(2, start) infinite; }
+@keyframes typing-blink { to { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .typing-caret { animation: none; } }

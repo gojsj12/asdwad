@@ -1,0 +1,6 @@
+{
+  "name": "ไลฟ์แมทช์ อารีนา — เกมคณิตศาสตร์ TikTok Live",
+  "description": "เกมตอบคำถามคณิตศาสตร์สำหรับไลฟ์สด TikTok พร้อมระบบเชื่อมต่อช่องไลฟ์ แสดงรูปของขวัญจริง เสียงอ่าน AI และตารางอันดับผู้เล่น",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
